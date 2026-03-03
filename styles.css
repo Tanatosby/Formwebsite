@@ -1,0 +1,132 @@
+/* 
+=========================================
+ESTILOS GENERALES
+=========================================
+*/
+
+/* Reset básico para eliminar márgenes y paddings por defecto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo del body para centrar contenido vertical y horizontalmente */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Tipografía moderna y limpia */
+    background-color: #f4f4f4; /* Fondo gris claro elegante */
+    display: flex; /* Permite centrar con flexbox */
+    justify-content: center; /* Centrado horizontal */
+    align-items: center; /* Centrado vertical */
+    height: 100vh; /* Ocupa toda la altura de la pantalla */
+}
+
+
+/* 
+=========================================
+CONTENEDOR DEL FORMULARIO
+=========================================
+*/
+
+/* Caja blanca que contiene el formulario */
+.container {
+    background-color: #ffffff; /* Fondo blanco limpio */
+    padding: 40px; /* Espaciado interno */
+    border-radius: 12px; /* Bordes redondeados suaves */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); /* Sombra elegante */
+    width: 100%;
+    max-width: 420px; /* Ancho máximo para diseño profesional */
+}
+
+/* Título principal */
+.container h1 {
+    text-align: center; /* Centrado */
+    margin-bottom: 10px;
+    color: #333; /* Gris oscuro */
+}
+
+/* Subtítulo */
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 30px;
+    color: #777; /* Gris medio */
+}
+
+
+/* 
+=========================================
+CAMPOS DEL FORMULARIO
+=========================================
+*/
+
+/* Contenedor individual de cada campo */
+.form-group {
+    margin-bottom: 20px; /* Espacio entre campos */
+}
+
+/* Etiquetas de los campos */
+.form-group label {
+    display: block; /* Hace que ocupe toda la línea */
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #444;
+}
+
+/* Inputs del formulario */
+.form-group input {
+    width: 100%; /* Ocupa todo el ancho */
+    padding: 10px 12px; /* Espaciado interno */
+    border: 1px solid #ddd; /* Borde suave */
+    border-radius: 8px; /* Bordes redondeados */
+    font-size: 14px;
+    transition: all 0.3s ease; /* Animación suave al enfocar */
+}
+
+/* Efecto cuando el usuario hace clic en el campo */
+.form-group input:focus {
+    outline: none; /* Elimina borde azul por defecto */
+    border-color: #c0392b; /* Color elegante tipo vino */
+    box-shadow: 0 0 5px rgba(192, 57, 43, 0.3);
+}
+
+
+/* 
+=========================================
+BOTÓN DE ENVÍO
+=========================================
+*/
+
+/* Botón principal */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #c0392b; /* Rojo vino elegante */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Animación suave */
+}
+
+/* Efecto hover para hacerlo interactivo */
+.submit-btn:hover {
+    background-color: #a93226; /* Rojo más oscuro al pasar el mouse */
+    transform: translateY(-2px); /* Ligero efecto elevación */
+}
+
+
+/* 
+=========================================
+RESPONSIVE DESIGN
+=========================================
+*/
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 480px) {
+    .container {
+        padding: 25px; /* Reduce padding en móviles */
+    }
+}
